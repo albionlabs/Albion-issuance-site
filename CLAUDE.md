@@ -88,3 +88,20 @@ _Commands will be updated as the project structure is established. Typical Svelt
 - Always display transaction costs (gas fees) before execution
 - Implement proper loading states for blockchain operations
 - Test thoroughly on testnets before mainnet deployment
+
+## Wressle / Albion programme data — use the vendored skills
+
+Two skills are vendored under `.claude/skills/` (canonical source:
+`albionlabs/albion.agent` — edit there, re-copy here):
+
+- **albion-intelligence-data** — Wressle programme dashboard + albion.intelligence
+  platform: raised, distributions, claims, holders, KPIs, field/licence/well data.
+  Recipes read committed JSON from private repos via `gh` (your GitHub auth must
+  reach the albionlabs org). Every figure carries its `generatedAt` date.
+- **albion-dex-data** — live token/DEX state: Raindex subgraph (keyless), vault
+  balances, api.albionlabs.org REST.
+
+Rules: never invent or hand-type Wressle figures into site content — pull them via
+these skills and cite freshness. If a number the site needs is not reachable through
+them, say so rather than guessing; the skills define which counts/figures are
+semantically safe to quote.
