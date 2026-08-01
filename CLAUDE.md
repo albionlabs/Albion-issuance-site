@@ -94,10 +94,12 @@ _Commands will be updated as the project structure is established. Typical Svelt
 Two skills are vendored under `.claude/skills/` (canonical source:
 `albionlabs/albion.agent` — edit there, re-copy here):
 
-- **albion-intelligence-data** — Wressle programme dashboard + albion.intelligence
-  platform: raised, distributions, claims, holders, KPIs, field/licence/well data.
-  Recipes read committed JSON from private repos via `gh` (your GitHub auth must
-  reach the albionlabs org). Every figure carries its `generatedAt` date.
+- **wressle-programme-data** — the Wressle programme dashboard: raised, distributions,
+  claims, holders, KPIs, payouts, fair value. Recipes read committed JSON from the
+  private albion-programme-dashboard repo via `gh` (your GitHub auth must reach the
+  albionlabs org). Every figure carries its `generatedAt` date. (Platform entity/field
+  data — operators, production, reserves — lives in albion.agent's
+  albion-intelligence-data skill; vendor that too if the site ever needs it.)
 - **albion-dex-data** — live token/DEX state: Raindex subgraph (keyless), vault
   balances, api.albionlabs.org REST.
 
